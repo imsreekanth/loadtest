@@ -1,0 +1,37 @@
+syntax = "proto3";
+
+package com.cisco.wcc.ccai.media.v1;
+
+// The core Cisco Media Forking Audio Service
+service ConversationAudio {
+    rpc StreamConversationAudio (stream StreamConversationAudioRequest) returns (stream StreamConversationAudioResponse);
+}
+
+message StreamConversationAudioRequest {
+    string conversationId = 1;
+    string customerOrgId = 2;
+    AudioConfig audio = 3;
+}
+
+message AudioConfig {
+    bytes audioData = 1;
+    
+    enum AudioEncoding {
+        AUDIO_ENCODING_UNSPECIFIED = 0;
+        MULAW = 1;
+    }
+    AudioEncoding encoding = 2;
+    
+    int32 sampleRateHertz = 3;
+    
+    enum AudioRole {
+        AUDIO_ROLE_UNSPECIFIED = 0;
+        CALLER = 1;
+        AGENT = 2;
+    }
+    AudioRole role = 4;
+}
+
+message StreamConversationAudioResponse {
+    string statusMessage = 1;
+}

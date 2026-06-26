@@ -1,0 +1,810 @@
+2026-06-23 18:07:59,895 [ERROR] ❌ Automation runtime failure compiling Excel sheet: No module named 'openpyxl'
+2026-06-23 18:09:56,750 [ERROR] ❌ Automation runtime failure compiling Excel sheet: No module named 'openpyxl'
+2026-06-23 18:21:43,692 [ERROR] ❌ Automation runtime failure compiling master workbook file: No module named 'openpyxl'
+2026-06-23 18:23:55,264 [ERROR] ❌ Automation runtime failure compiling master workbook file: No module named 'openpyxl'
+2026-06-23 18:26:06,935 [ERROR] ❌ Automation runtime failure compiling master workbook file: No module named 'openpyxl'
+2026-06-23 18:31:46,514 [ERROR] [ID:stress-locust-1589316687440-1782219627] Call 1 Stream Severed/Refused. Duration: 78471.20ms
+2026-06-23 18:31:46,517 [ERROR] [ID:stress-locust-1589316654640-1782219627] Call 1 Stream Severed/Refused. Duration: 78472.98ms
+2026-06-23 18:31:46,517 [ERROR] [ID:stress-locust-1589316658160-1782219627] Call 1 Stream Severed/Refused. Duration: 78457.71ms
+2026-06-23 18:31:46,569 [ERROR] [ID:stress-locust-1589298785120-1782219627] Call 1 Stream Severed/Refused. Duration: 78532.56ms
+2026-06-23 18:31:46,573 [ERROR] [ID:stress-locust-1589298828720-1782219627] Call 1 Stream Severed/Refused. Duration: 78536.54ms
+2026-06-23 18:31:46,573 [ERROR] [ID:stress-locust-1589298909648-1782219627] Call 1 Stream Severed/Refused. Duration: 78537.67ms
+2026-06-23 18:31:46,577 [ERROR] [ID:stress-locust-1589298908080-1782219627] Call 1 Stream Severed/Refused. Duration: 78541.86ms
+2026-06-23 18:31:46,583 [ERROR] [ID:stress-locust-1589298744976-1782219627] Call 1 Stream Severed/Refused. Duration: 78539.73ms
+2026-06-23 18:31:46,586 [ERROR] [ID:stress-locust-1589316687088-1782219627] Call 1 Stream Severed/Refused. Duration: 78541.41ms
+2026-06-23 18:31:46,586 [ERROR] [ID:stress-locust-1589316655280-1782219627] Call 1 Stream Severed/Refused. Duration: 78534.81ms
+2026-06-23 18:31:46,590 [ERROR] [ID:stress-locust-1589316655920-1782219627] Call 1 Stream Severed/Refused. Duration: 78538.74ms
+2026-06-23 18:31:46,591 [ERROR] [ID:stress-locust-1589316798896-1782219627] Call 1 Stream Severed/Refused. Duration: 78501.94ms
+2026-06-23 18:31:46,597 [ERROR] [ID:stress-locust-1589316798576-1782219627] Call 1 Stream Severed/Refused. Duration: 78516.40ms
+2026-06-23 18:31:46,602 [ERROR] [ID:stress-locust-1589316657520-1782219627] Call 1 Stream Severed/Refused. Duration: 78541.94ms
+2026-06-23 18:31:46,602 [ERROR] [ID:stress-locust-1589316804976-1782219627] Call 1 Stream Severed/Refused. Duration: 78499.42ms
+2026-06-23 18:31:46,607 [ERROR] [ID:stress-locust-1589316803056-1782219627] Call 1 Stream Severed/Refused. Duration: 78506.26ms
+2026-06-23 18:31:46,608 [ERROR] [ID:stress-locust-1589316797616-1782219627] Call 1 Stream Severed/Refused. Duration: 78528.17ms
+2026-06-23 18:31:46,627 [ERROR] [ID:stress-locust-1589316802416-1782219627] Call 1 Stream Severed/Refused. Duration: 78525.48ms
+2026-06-23 18:31:46,629 [ERROR] [ID:stress-locust-1589316662640-1782219627] Call 1 Stream Severed/Refused. Duration: 78558.05ms
+2026-06-23 18:31:46,638 [ERROR] [ID:stress-locust-1589316810736-1782219627] Call 1 Stream Severed/Refused. Duration: 78516.95ms
+2026-06-23 18:31:46,639 [ERROR] [ID:stress-locust-1589316803696-1782219627] Call 1 Stream Severed/Refused. Duration: 78537.29ms
+2026-06-23 18:31:46,665 [ERROR] [ID:stress-locust-1589316660400-1782219627] Call 1 Stream Severed/Refused. Duration: 78602.81ms
+2026-06-23 18:31:46,665 [ERROR] [ID:stress-locust-1589316809456-1782219627] Call 1 Stream Severed/Refused. Duration: 78545.08ms
+2026-06-23 18:31:46,672 [ERROR] [ID:stress-locust-1589316663600-1782219627] Call 1 Stream Severed/Refused. Duration: 78600.18ms
+2026-06-23 18:31:46,672 [ERROR] [ID:stress-locust-1589316661360-1782219627] Call 1 Stream Severed/Refused. Duration: 78609.75ms
+2026-06-23 18:31:46,675 [ERROR] [ID:stress-locust-1589316660080-1782219627] Call 1 Stream Severed/Refused. Duration: 78610.92ms
+2026-06-23 18:31:46,685 [ERROR] [ID:stress-locust-1589316810096-1782219627] Call 1 Stream Severed/Refused. Duration: 78564.13ms
+2026-06-23 18:31:46,721 [ERROR] [ID:stress-locust-1589316807216-1782219627] Call 1 Stream Severed/Refused. Duration: 78608.83ms
+2026-06-23 18:31:46,722 [ERROR] [ID:stress-locust-1589316663280-1782219627] Call 1 Stream Severed/Refused. Duration: 78650.90ms
+2026-06-23 18:31:46,722 [ERROR] [ID:stress-locust-1589316661040-1782219627] Call 1 Stream Severed/Refused. Duration: 78653.12ms
+2026-06-23 18:31:46,723 [ERROR] [ID:stress-locust-1589316799856-1782219627] Call 1 Stream Severed/Refused. Duration: 78630.93ms
+2026-06-23 18:31:46,730 [ERROR] [ID:stress-locust-1589316660720-1782219627] Call 1 Stream Severed/Refused. Duration: 78660.09ms
+2026-06-23 18:31:46,731 [ERROR] [ID:stress-locust-1589316800496-1782219627] Call 1 Stream Severed/Refused. Duration: 78639.88ms
+2026-06-23 18:31:46,763 [ERROR] [ID:stress-locust-1589316804336-1782219627] Call 1 Stream Severed/Refused. Duration: 78652.25ms
+2026-06-23 18:31:46,765 [ERROR] [ID:stress-locust-1589298461136-1782219627] Call 1 Stream Severed/Refused. Duration: 78729.31ms
+2026-06-23 18:31:46,783 [ERROR] [ID:stress-locust-1589298494064-1782219627] Call 1 Stream Severed/Refused. Duration: 78748.24ms
+2026-06-23 18:31:46,792 [ERROR] [ID:stress-locust-1589316662320-1782219627] Call 1 Stream Severed/Refused. Duration: 78722.08ms
+2026-06-23 18:31:46,793 [ERROR] [ID:stress-locust-1589316663920-1782219627] Call 1 Stream Severed/Refused. Duration: 78721.58ms
+2026-06-23 18:31:46,796 [ERROR] [ID:stress-locust-1589316662960-1782219627] Call 1 Stream Severed/Refused. Duration: 78724.57ms
+2026-06-23 18:31:46,799 [ERROR] [ID:stress-locust-1589316665200-1782219627] Call 1 Stream Severed/Refused. Duration: 78720.29ms
+2026-06-23 18:31:46,812 [ERROR] [ID:stress-locust-1589316801776-1782219627] Call 1 Stream Severed/Refused. Duration: 78719.29ms
+2026-06-23 18:31:46,820 [ERROR] [ID:stress-locust-1589316796656-1782219627] Call 1 Stream Severed/Refused. Duration: 78740.00ms
+2026-06-23 18:31:46,827 [ERROR] [ID:stress-locust-1589316808176-1782219627] Call 1 Stream Severed/Refused. Duration: 78708.25ms
+2026-06-23 18:31:46,846 [ERROR] [ID:stress-locust-1589316803376-1782219627] Call 1 Stream Severed/Refused. Duration: 78743.47ms
+2026-06-23 18:31:46,847 [ERROR] [ID:stress-locust-1589316806256-1782219627] Call 1 Stream Severed/Refused. Duration: 78736.27ms
+2026-06-23 18:31:46,848 [ERROR] [ID:stress-locust-1589316809136-1782219627] Call 1 Stream Severed/Refused. Duration: 78728.62ms
+2026-06-23 18:51:46,576 [ERROR] [VU:2011086320208] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,578 [ERROR] [VU:2011086320848] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,579 [ERROR] [VU:2011086313808] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,580 [ERROR] [VU:2011086315408] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,584 [ERROR] [VU:2011086320528] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,601 [ERROR] [VU:2011086323088] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,602 [ERROR] [VU:2011086322768] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,603 [ERROR] [VU:2011086440720] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,629 [ERROR] [VU:2011086319568] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,633 [ERROR] [VU:2011086318608] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,641 [ERROR] [VU:2011086314768] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,645 [ERROR] [VU:2011086442960] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,646 [ERROR] [VU:2011086438800] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,659 [ERROR] [VU:2011086313168] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,668 [ERROR] [VU:2011086321168] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,673 [ERROR] [VU:2011086447120] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,674 [ERROR] [VU:2011086450640] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,676 [ERROR] [VU:2011086445840] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,677 [ERROR] [VU:2011086444240] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,677 [ERROR] [VU:2011086447440] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,678 [ERROR] [VU:2011086450960] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,692 [ERROR] [VU:2011068245072] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,693 [ERROR] [VU:2011086448080] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,694 [ERROR] [VU:2011086452560] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,698 [ERROR] [VU:2011086451280] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,699 [ERROR] [VU:2011086357072] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,700 [ERROR] [VU:2011086357328] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,704 [ERROR] [VU:2011086261792] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,705 [ERROR] [VU:2011068443696] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,708 [ERROR] [VU:2011086316368] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,709 [ERROR] [VU:2011086329072] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,710 [ERROR] [VU:2011086341856] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.INTERNAL
+	details = "Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+	debug_error_string = "INTERNAL:Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))"
+>
+2026-06-23 18:51:46,719 [ERROR] [VU:2011086443280] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,720 [ERROR] [VU:2011086439440] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,734 [ERROR] [VU:2011086443600] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,742 [ERROR] [VU:2011086453200] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,756 [ERROR] [VU:2011086439120] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,758 [ERROR] [VU:2011086446480] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,765 [ERROR] [VU:2011086446800] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,765 [ERROR] [VU:2011086448720] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,766 [ERROR] [VU:2011086444880] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,770 [ERROR] [VU:2011086451600] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,770 [ERROR] [VU:2011086451920] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,785 [ERROR] [VU:2011086449040] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,786 [ERROR] [VU:2011086450320] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,788 [ERROR] [VU:2011086449360] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,790 [ERROR] [VU:2011086314128] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,796 [ERROR] [VU:2011086314448] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,800 [ERROR] [VU:2011086315088] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-23 18:51:46,800 [ERROR] [VU:2011086321488] Call Failed | Error Trace: <_MultiThreadedRendezvous of RPC that terminated with:
+	status = StatusCode.UNAVAILABLE
+	details = "Received http2 header with status: 502"
+	debug_error_string = "UNAVAILABLE:Received http2 header with status: 502"
+>
+2026-06-24 10:28:00,933 [ERROR] [CiscoID:95777127-607d-41ac-8051-7ecdbe9c45de] Call Failed | Error Trace: DEADLINE_EXCEEDED: Stream removed (Deadline Exceeded)
+2026-06-24 10:28:00,935 [ERROR] [CiscoID:3b52db91-5687-4893-8c1f-28df81cd287c] Call Failed | Error Trace: DEADLINE_EXCEEDED: Stream removed (Deadline Exceeded)
+2026-06-24 10:34:44,271 [ERROR] [CiscoID:ea164018-a223-4f7c-a90d-965ccd973738] Call Failed | Error Trace: Client audio send loop exceeded 75s before stream completion
+2026-06-24 10:52:51,755 [WARNING] ⚠️ Primary report was locked. Report saved to fallback path: reports/cisco_1min_stream_report_1782278571.xlsx
+2026-06-24 11:39:34,197 [ERROR] ❌ Failed to update combined workbook: [Errno 13] Permission denied: 'reports/combined_grpc_suite_report.xlsx'
+2026-06-24 11:43:15,672 [WARNING] [CiscoID:06c0e0fd-9c42-4d49-b096-62979607d798] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:15,677 [WARNING] [CiscoID:12ff6c39-dd50-462b-a027-3e356e7ceb71] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:15,864 [WARNING] [CiscoID:54084ecb-df9b-49fc-a0f2-60b1ca03195e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:15,867 [WARNING] [CiscoID:54d8d45e-b801-4d95-a292-6cb755e8fab5] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:15,868 [WARNING] [CiscoID:b107b221-7803-43d0-800a-76c81078bcb1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:15,894 [WARNING] [CiscoID:f180be63-9acb-4c36-87d2-b7ccee79a017] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:15,898 [WARNING] [CiscoID:b7edc4b2-8215-4ae7-ac95-9eb322d3041d] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,377 [WARNING] [CiscoID:8eb39fa2-0976-404c-9037-a8efd49bfeba] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,389 [WARNING] [CiscoID:05c24cac-aa73-45e2-8f17-0394c36dcae8] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,412 [WARNING] [CiscoID:0a7896e4-7c3e-49e8-b220-850fd477e953] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,587 [WARNING] [CiscoID:2da17692-5676-40e0-936b-dc93f5a0a17a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,588 [WARNING] [CiscoID:9138c694-84bd-43d1-8f12-e860b02b7ddd] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,589 [WARNING] [CiscoID:42c57376-daf5-44d7-9e64-9e384ca7abd0] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,590 [WARNING] [CiscoID:c5412448-8d3c-4224-aac8-f915f9f9de42] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,592 [WARNING] [CiscoID:72cd32b0-71b1-47bc-87d1-75aaa197973c] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,654 [WARNING] [CiscoID:a8f0274c-cf41-4036-b61b-fa62bc9ae256] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,654 [WARNING] [CiscoID:44929d3f-e860-429f-8014-261345762232] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,666 [WARNING] [CiscoID:fc77ea75-5b69-470a-ad0d-004ad24e50bb] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,689 [WARNING] [CiscoID:daa5ba36-17e9-469c-991d-650aea613bf0] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,736 [WARNING] [CiscoID:e43437ef-c250-4ae8-91cf-dd3af6a0b69e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,737 [WARNING] [CiscoID:6cee76ae-fd87-4c81-abc1-c8905bd0f122] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,744 [WARNING] [CiscoID:cdaf2484-f7fb-4136-a45f-0d8d06305838] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,745 [WARNING] [CiscoID:e37064d2-d070-4947-a0f8-7db6ae8cda69] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,745 [WARNING] [CiscoID:c7575446-6ae2-4195-9e10-79dc95fb68f6] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,746 [WARNING] [CiscoID:0be8ca2e-c8c3-4c81-9a3d-6bc357aae98f] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,748 [WARNING] [CiscoID:3af6cf63-cd3a-4c17-8220-10f3e5c4204c] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,751 [WARNING] [CiscoID:45dd8d02-14f4-4d05-8acb-56a958241a82] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,804 [WARNING] [CiscoID:70c380c1-70d4-4f8c-922c-d845e0fa158c] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,807 [WARNING] [CiscoID:5a2402ca-0ccb-48df-a5c7-3cb2dbdf2e33] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,818 [WARNING] [CiscoID:685d0d78-f9e8-4b1b-b341-d8a3ecf76bca] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,822 [WARNING] [CiscoID:1fffb0ba-164e-4c09-9dc6-c31ef0948b14] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,878 [WARNING] [CiscoID:62559d38-de21-45e6-b946-3cbeb09a4b78] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,895 [WARNING] [CiscoID:2962e0cf-ed49-499f-816c-b7f4cc137135] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,897 [WARNING] [CiscoID:18bf30c3-a700-47ba-bc5c-8956e57d7a35] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,900 [WARNING] [CiscoID:ff96a84c-9303-411c-9e4d-a925dbf3c880] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,909 [WARNING] [CiscoID:6ab36c5b-f0ef-42a1-acf1-db3e83a64884] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,952 [WARNING] [CiscoID:a8bb37a5-2e17-49cd-9e1e-b3eaa68c0db4] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,961 [WARNING] [CiscoID:d3433494-1647-427e-81bf-44a1a19f742d] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,962 [WARNING] [CiscoID:85cf8622-9d99-4ee2-a114-61bb61f1392b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,963 [WARNING] [CiscoID:d8c5f708-79c5-404a-b8e4-32fae02280f3] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:16,964 [WARNING] [CiscoID:5803a01f-7b0f-4a3d-bcbb-db77db02e832] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:17,025 [WARNING] [CiscoID:2b4bc8fd-c2c0-4570-bd9f-38aef888e415] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:17,025 [WARNING] [CiscoID:70ca7969-d5d1-418d-8a27-d3dfcf40821f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:17,026 [WARNING] [CiscoID:1edad6bf-0cbb-4326-8cf7-b0c2c08897ca] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:17,030 [WARNING] [CiscoID:4250e948-60fd-42f6-a3a5-60dd636157d3] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 11:43:17,031 [WARNING] [CiscoID:df8b5343-8ddf-436a-8919-b57536cd3a6b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,538 [WARNING] [CiscoID:ed84e9ad-22a9-4bc2-b72b-8b32d880b01f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,541 [WARNING] [CiscoID:af3b315c-f135-4812-b87b-b8be542fbb40] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,593 [WARNING] [CiscoID:b6de223d-9e7c-4e36-9c27-fbc89edba7e2] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,594 [WARNING] [CiscoID:6b8fec45-a95f-4abb-81c4-50634fa98d4a] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,596 [WARNING] [CiscoID:e8be6b67-7ece-4587-81bf-63627b33a91e] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,597 [WARNING] [CiscoID:c75e4ec3-af0f-427a-93bb-511f614541ee] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,610 [WARNING] [CiscoID:f04c77ce-06be-4f40-8293-aa7733130cb7] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,613 [WARNING] [CiscoID:8c4bc21e-4226-49c1-af04-d1b35c645dd7] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,661 [WARNING] [CiscoID:2e9dca1c-3d25-4e06-b8b0-68bcd97ddcfa] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,662 [WARNING] [CiscoID:5739feae-d872-4615-b291-c8a07e2f4841] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,664 [WARNING] [CiscoID:19d3aab1-5f4e-41e3-adb6-37c0af713f0c] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,687 [WARNING] [CiscoID:d652875f-dbde-4989-a4cc-7171b911b05d] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,689 [WARNING] [CiscoID:9f73e37e-060a-4491-bb79-fe364f0dcdc2] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,690 [WARNING] [CiscoID:063376bc-794e-4050-8705-8afdb713831c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,718 [WARNING] [CiscoID:3118cd9c-fe38-4b89-846d-52e413d1d1a1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,718 [WARNING] [CiscoID:f9f531e9-9dad-4f1c-9035-c122c74fdd30] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,719 [WARNING] [CiscoID:1bb224af-6ae2-4936-b87f-b0388de98ab1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,720 [WARNING] [CiscoID:5905f594-30d4-4a9c-ae71-e913288e7094] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,721 [WARNING] [CiscoID:ec5d4085-0bee-442d-ad5c-c9a52df913d8] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,746 [WARNING] [CiscoID:e3465ff6-1c34-4fbb-839d-ea16260ebf34] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,747 [WARNING] [CiscoID:457573c1-f90c-4e8e-9168-7e3571738145] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,748 [WARNING] [CiscoID:f6f23ce0-584c-4741-9d5d-ec83a74d1037] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,749 [WARNING] [CiscoID:75f0df7f-eebf-4a99-a0eb-468747ddecec] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,775 [WARNING] [CiscoID:e3dc8241-a196-4ed5-8907-6156aee94b0d] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,790 [WARNING] [CiscoID:117a5910-e599-4096-974d-641c878d6f9e] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,791 [WARNING] [CiscoID:b6e83c3e-cd93-44e6-ad91-b58d81a4c23b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,807 [WARNING] [CiscoID:bcd5ddc5-de58-4b21-820b-cdb85bd9908d] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,807 [WARNING] [CiscoID:4c67bdfa-e798-4252-83e4-07245f51ec75] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,808 [WARNING] [CiscoID:995a46e3-c12c-46f8-97c9-fe61ba82a705] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,809 [WARNING] [CiscoID:e7da73c3-43a0-47b4-88d6-6f221648548e] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,810 [WARNING] [CiscoID:51c3fa19-d5f0-4617-a865-8ce30d1462e9] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,810 [WARNING] [CiscoID:86b5f753-cead-4fad-a90e-a3ec16986a7e] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,832 [WARNING] [CiscoID:e1b17bea-67b3-42bd-9ff0-384286ad787f] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,833 [WARNING] [CiscoID:b55c4dba-b8ab-4faa-8a45-eb46c6397569] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,834 [WARNING] [CiscoID:645c0feb-82a9-4770-ade3-6b330684cfb1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,857 [WARNING] [CiscoID:aa5ed414-93a8-4b81-bbef-4ddd8a450bae] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,857 [WARNING] [CiscoID:76216891-614a-41d9-b5f6-3fe0d2a56b2f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,858 [WARNING] [CiscoID:4bb0a499-1f42-4e1d-95d3-0bd1f9c21293] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,867 [WARNING] [CiscoID:e6d4b573-c7eb-4850-8fac-64dee031512a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,867 [WARNING] [CiscoID:e81a5495-1375-4634-a600-5fa94faf686f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,885 [WARNING] [CiscoID:4d652442-0112-47cc-b5e5-9d09471a37dc] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,907 [WARNING] [CiscoID:3dbe815b-23b5-4eb0-9f7a-f1f8c36c4dbc] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,913 [WARNING] [CiscoID:9166cade-51a9-49d9-afb6-88fdda7a3e47] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,913 [WARNING] [CiscoID:1e463d73-2a94-4886-b891-341ea15db0db] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,918 [WARNING] [CiscoID:a26503aa-3859-455c-8235-d5b3772029bf] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,920 [WARNING] [CiscoID:81453936-6dc1-4b41-a586-0c558b6f51fc] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,921 [WARNING] [CiscoID:c60b1354-dcec-4d83-8ae5-293d3b02df56] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:03:15,960 [WARNING] [CiscoID:4d0ee6af-3816-4d17-9140-ea75a4493915] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:21:22,620 [ERROR] ❌ Failed to update combined workbook: [Errno 13] Permission denied: 'reports/combined_grpc_suite_report.xlsx'
+2026-06-24 12:29:13,976 [ERROR] ❌ Failed to update combined workbook: File is not a zip file
+2026-06-24 12:29:56,493 [WARNING] ⚠️ Existing combined workbook is unreadable (File is not a zip file). Recreating workbook.
+2026-06-24 12:43:15,668 [WARNING] [CiscoID:ad2e8f5c-b28d-443d-b1bd-2723544db844] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:15,988 [WARNING] [CiscoID:2940e423-9a71-4e58-8e3f-aa2a0d492ded] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,019 [WARNING] [CiscoID:f5cf59b3-bc2f-4a2b-a3e7-cdb564b378ca] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,033 [WARNING] [CiscoID:99516869-33b4-4cc8-967c-387e9d464191] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,042 [WARNING] [CiscoID:8a262bdb-f41a-4b16-a456-466aaad24e5d] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,215 [WARNING] [CiscoID:008700bc-0f00-4876-9575-d385ce20ba91] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,223 [WARNING] [CiscoID:98a07efc-6fc9-4480-b102-c3376b21b305] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,448 [WARNING] [CiscoID:019a2ae2-8f65-49c3-84cc-88468eebb4dd] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,450 [WARNING] [CiscoID:07917d59-25c7-4097-8607-e0393c92db57] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,451 [WARNING] [CiscoID:93994369-6792-41bb-934a-0b51ee6a2634] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,458 [WARNING] [CiscoID:ff8c2514-eecc-41cb-a795-73f896132130] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:16,467 [WARNING] [CiscoID:8bdb8ddf-ce51-41e4-9872-c81b9b73344c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:17,008 [WARNING] [CiscoID:7a272813-7599-486e-ab97-cfbd7ee3c297] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:17,015 [WARNING] [CiscoID:0db9e639-e3e3-4d13-9e81-aa04f6e4906b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:17,036 [WARNING] [CiscoID:a3002bdb-e29b-4f96-a15b-66cce7f368a9] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:17,046 [WARNING] [CiscoID:fa936b3d-9fc3-42c4-9054-f0f030c6a315] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:17,074 [WARNING] [CiscoID:b23262e5-4658-4233-8450-425a05cabe44] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:17,403 [WARNING] [CiscoID:a474c187-048e-47eb-98f7-98e6bb2b84c8] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:17,413 [WARNING] [CiscoID:9db3d250-2c26-47dd-a9d0-5f799a6296f0] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:17,439 [WARNING] [CiscoID:b5824078-244c-4663-b33b-df824c75bee1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:17,447 [WARNING] [CiscoID:2854c00c-097b-4657-8471-5d5a5c7dbbd9] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,057 [WARNING] [CiscoID:662e4c76-75b5-4bb8-bfc6-c6751879f2aa] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,085 [WARNING] [CiscoID:023a5c47-abd1-4198-8e5c-5343ca11241e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,099 [WARNING] [CiscoID:5a507387-8d26-4885-a29f-8ef06370fb65] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,244 [WARNING] [CiscoID:d98386d9-6bdd-42a5-9748-c1bd9ed6f60a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,245 [WARNING] [CiscoID:77ce1ea2-2212-40a9-9a91-ca9a824e0cff] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,374 [WARNING] [CiscoID:98ef023f-bbce-4d7b-b81c-09ed46656ec6] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,376 [WARNING] [CiscoID:766c1ce2-f2c5-4666-a3be-d3b7fc9cb46e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,378 [WARNING] [CiscoID:a8297233-8e16-4db0-ba5c-a10a69b43541] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,380 [WARNING] [CiscoID:c1db7cfc-bd54-41ec-94d2-893e9e9c486a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,381 [WARNING] [CiscoID:876d4418-e9e2-4b2e-a1e1-5b1f71b3c1ea] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,382 [WARNING] [CiscoID:c8b3300b-ef4f-4bb8-a3f5-c804010725b1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,382 [WARNING] [CiscoID:92fb2c59-28da-4fad-be93-d4de47add738] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,443 [WARNING] [CiscoID:0c09296a-ffcf-4012-b9e3-ef7999edda5d] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,448 [WARNING] [CiscoID:e34a71ce-04d9-4e97-9985-9f054d4e7ec4] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,520 [WARNING] [CiscoID:1426511e-5f74-4e2a-841f-cf06bf79e601] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,527 [WARNING] [CiscoID:589580e9-96a6-413b-bacd-fcbf7c90c17d] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,527 [WARNING] [CiscoID:ea8f9b8c-15ee-4aaa-9786-45daf7c52d19] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,528 [WARNING] [CiscoID:41e8b8f3-90c9-40c6-93c9-bcd2bafaaeb6] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,528 [WARNING] [CiscoID:be29b7c9-bebc-4816-bcbd-900895bd9d89] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,529 [WARNING] [CiscoID:687637dd-107b-419d-92ed-8c94faa23d55] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,530 [WARNING] [CiscoID:02fc4bad-26b2-448b-a040-613a88a248a0] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,591 [WARNING] [CiscoID:8a938270-b6a9-4c1c-8b09-4ab98e8c746e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:43:18,637 [WARNING] [CiscoID:33d2c989-8a1a-44ed-a310-9d5a50aee72d] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,776 [WARNING] [CiscoID:10a8547c-dc1e-4692-9e2c-92d8013789ff] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,792 [WARNING] [CiscoID:da4352ab-d34e-437b-ba45-86ab2d2ae56c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,793 [WARNING] [CiscoID:fa36126d-3461-44ef-89c2-82016bc6b047] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,838 [WARNING] [CiscoID:5418da68-9134-4b77-b5a5-6db60b281969] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,842 [WARNING] [CiscoID:4fa17f3b-6767-421d-bba5-4ea43dc809df] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,843 [WARNING] [CiscoID:20fbf4ac-6b12-4e78-8fea-64028c49bc9e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,880 [WARNING] [CiscoID:2fb36854-05a1-4648-898a-11de4d2f19fc] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,882 [WARNING] [CiscoID:dc66df64-7de3-440b-aedb-790b751e8833] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,883 [WARNING] [CiscoID:7d9b3182-5894-40e8-a508-55b49f73ea76] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,883 [WARNING] [CiscoID:6a850818-fe5c-4e24-b1f4-8fec535272b3] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,884 [WARNING] [CiscoID:2ab9e564-e68d-465e-a49a-1804e71d4530] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,885 [WARNING] [CiscoID:76655066-ee53-4902-8eb0-038d6e2e0a53] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,886 [WARNING] [CiscoID:8f983ed1-f056-470d-b1a9-fa88e3045046] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,887 [WARNING] [CiscoID:5d9bd46d-8d2b-4533-9d0e-8c77880b12f7] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,887 [WARNING] [CiscoID:3b834e20-cfcb-4fca-9abf-fe194fbc3c76] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,888 [WARNING] [CiscoID:28452bfe-9bbe-4897-8615-782923bd4ea2] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,891 [WARNING] [CiscoID:2b1bb912-3dce-460b-9e97-bd9ade38b594] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,891 [WARNING] [CiscoID:912b5b84-b8cc-491b-8372-7babb01e3d5c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,922 [WARNING] [CiscoID:74296970-7150-4d03-ba7c-f7d3ab57d2b7] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,923 [WARNING] [CiscoID:026e9f67-8f35-4725-8fec-fa21dd78521a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,941 [WARNING] [CiscoID:1e988110-5b62-4949-b902-a6d65338d13e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,942 [WARNING] [CiscoID:229b2ae3-394b-4984-af31-3519bca528d9] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,957 [WARNING] [CiscoID:947af7f8-d484-4e2b-a162-ad79cb30b039] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,958 [WARNING] [CiscoID:5f9a4ea1-32d8-456b-9c89-7af9cb155c36] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,959 [WARNING] [CiscoID:7cb848c9-af37-4108-8d1a-cd55c8bdbd64] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,959 [WARNING] [CiscoID:bf7dc575-7247-4a32-af45-f9fe96fd50c4] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,962 [WARNING] [CiscoID:88b3d5a4-ecd7-42c5-97e8-8af91eb5d264] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,994 [WARNING] [CiscoID:9f2aa164-dbba-4f0d-9fea-6d3f99fcffb9] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,995 [WARNING] [CiscoID:d5363e46-feef-4497-9474-42712204411d] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:15,996 [WARNING] [CiscoID:1fb50ba8-395b-4939-94fb-51f10a1a7259] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,001 [WARNING] [CiscoID:0110790f-e537-4239-85c5-324154834f07] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,013 [WARNING] [CiscoID:5b42b48e-1d5c-4654-bf55-16e809f3d1e6] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,014 [WARNING] [CiscoID:b4592c5d-403c-4077-9ce8-65a5dc3845bc] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,015 [WARNING] [CiscoID:6bad5bec-a24e-47a5-841f-ba77f1822620] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,015 [WARNING] [CiscoID:84a5628a-f147-4f9f-818e-2d9084bb835a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,016 [WARNING] [CiscoID:adfb1046-8bb9-4a88-b517-382f08a3a651] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,054 [WARNING] [CiscoID:3f9f461e-a347-4f49-8eb2-0fd092bf61cb] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,055 [WARNING] [CiscoID:1a718aec-cb86-49bc-b52c-72dd6386ead6] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,055 [WARNING] [CiscoID:17bf2d4e-e12d-421c-b5ef-9ba50ec541f5] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,056 [WARNING] [CiscoID:1c0d69a8-9300-4488-a26c-ce56085c23cd] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,061 [WARNING] [CiscoID:adc67661-bd9e-46e5-8df0-83fe89b9bb2b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 12:53:16,067 [WARNING] [CiscoID:1e036fb7-db87-4c8e-be68-26b4010375ce] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,447 [WARNING] [CiscoID:04f35d65-e834-42bc-8537-e8e930443e33] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,458 [WARNING] [CiscoID:2d4314cd-096e-4a01-9ff8-a7022754f1bb] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,459 [WARNING] [CiscoID:4b35c17a-1ac3-4ac2-b2e2-8bbf5f9b5846] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,464 [WARNING] [CiscoID:6594ba41-2272-4750-81ec-6ae6f590d5a0] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,481 [WARNING] [CiscoID:80db5eeb-25dd-47c0-9e83-ccdb17f8c05a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,482 [WARNING] [CiscoID:1d39b8f1-fb2d-49d9-aa4a-cdf6a2c7c2c7] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,495 [WARNING] [CiscoID:e2f5a8bf-b905-4bfa-9f4c-5eb4761099cf] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,496 [WARNING] [CiscoID:6ec55b27-442e-473f-9f18-38cf546b7290] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,500 [WARNING] [CiscoID:31aa2513-4982-4048-8bd9-04792944bb17] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,507 [WARNING] [CiscoID:96814453-50b3-46ef-ae91-8a06fed365eb] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,510 [WARNING] [CiscoID:4453bf6a-5c46-44a0-842a-ef4c09158f2c] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,532 [WARNING] [CiscoID:c20e884a-d0a9-4a0a-942e-8c7f9e0672d9] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,533 [WARNING] [CiscoID:1a71943f-6fca-4327-bb17-6f8c31dba054] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,534 [WARNING] [CiscoID:e50b8197-9e96-4f88-8c4b-3522e47360cc] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,536 [WARNING] [CiscoID:6e335195-7cd5-4114-8215-1f3e18b26546] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,538 [WARNING] [CiscoID:23d9876d-75bf-497a-8954-fcde0da52dd6] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,561 [WARNING] [CiscoID:ea04ecd4-2e76-4fb6-94a7-0831045eabb7] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,562 [WARNING] [CiscoID:391bc28a-6f48-4f26-ba3b-9317d5fedb00] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,563 [WARNING] [CiscoID:2e0628db-611f-478a-9599-ce726ce7c5eb] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,595 [WARNING] [CiscoID:2463b889-89da-4f18-a292-18580b01ac03] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,596 [WARNING] [CiscoID:3fd68899-34fd-41d2-9dc4-add6301ed5e8] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,597 [WARNING] [CiscoID:34a584aa-8584-40b2-86d2-9ba56981aba2] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,615 [WARNING] [CiscoID:d05a505f-f22b-40c5-9d2d-b5227513df3a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,657 [WARNING] [CiscoID:236469e4-a590-45bb-9887-26e47a5cd703] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,659 [WARNING] [CiscoID:b42c37c6-063d-46a6-9a86-31a86f91c55f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,659 [WARNING] [CiscoID:0cfa9644-09e8-4cde-80f0-40086c3da6b7] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,660 [WARNING] [CiscoID:9440a3b6-8fbc-4198-be0f-b782c211ea32] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,661 [WARNING] [CiscoID:795a1a6f-6c77-4f41-8938-27c29fda4a7d] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,662 [WARNING] [CiscoID:fbfbd0e6-69bc-4b9f-8d1e-e92d92b6a2da] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,711 [WARNING] [CiscoID:486f9a82-148c-451c-bf9a-53dda70bd3ab] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,712 [WARNING] [CiscoID:06a56e86-1557-468a-816e-084035220dd2] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:08:15,720 [WARNING] [CiscoID:33214e57-6ebf-4fe9-a9b7-87f7293482ae] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:15:22,361 [WARNING] ⚠️ Existing combined workbook is unreadable ([Errno 13] Permission denied: 'reports/combined_grpc_suite_report.xlsx'). Recreating workbook.
+2026-06-24 13:15:22,372 [WARNING] ⚠️ Combined workbook locked (attempt 1/6). Retrying in 1s...
+2026-06-24 13:15:23,387 [WARNING] ⚠️ Combined workbook locked (attempt 2/6). Retrying in 1s...
+2026-06-24 13:15:24,403 [WARNING] ⚠️ Combined workbook locked (attempt 3/6). Retrying in 1s...
+2026-06-24 13:15:25,404 [WARNING] ⚠️ Combined workbook locked (attempt 4/6). Retrying in 1s...
+2026-06-24 13:15:26,419 [WARNING] ⚠️ Combined workbook locked (attempt 5/6). Retrying in 1s...
+2026-06-24 13:15:27,424 [ERROR] ❌ Failed to update combined workbook: [Errno 13] Permission denied: 'reports/combined_grpc_suite_report.xlsx'
+2026-06-24 13:23:15,863 [WARNING] [CiscoID:83dd3eac-496f-462a-a500-494cba4290ff] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:15,916 [WARNING] [CiscoID:a8760a01-c81a-4608-917c-7b952475111b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:15,926 [WARNING] [CiscoID:49554082-b378-496a-8ffd-0aa48d01ead1] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:15,941 [WARNING] [CiscoID:62eb26d3-1fac-4b04-b945-a60de52d9a2a] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:15,944 [WARNING] [CiscoID:82b8ec15-89a0-4005-a16b-9421e6b6b97e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:15,945 [WARNING] [CiscoID:47c5f8b5-41d6-4352-9ba5-4387938d8889] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:15,988 [WARNING] [CiscoID:4cf16b02-deb9-49f2-8c67-5ac45eb92b71] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:15,993 [WARNING] [CiscoID:45710b96-3d93-4b5d-85cb-f015a5df4d6b] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,020 [WARNING] [CiscoID:3aaa5b2a-aa05-4f18-9b04-9bf36d1a329b] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,021 [WARNING] [CiscoID:cd02029e-e4bb-408a-ae85-596efd69f3d3] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,022 [WARNING] [CiscoID:c5412f6c-1f6a-4d64-9413-8d9319490003] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,023 [WARNING] [CiscoID:08161260-be76-41de-889d-ea100a3e23e3] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,024 [WARNING] [CiscoID:ca177bf6-b87a-4010-b52d-6fcac7b6e556] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,025 [WARNING] [CiscoID:5134233e-f74b-4e46-b937-bbc8151d2963] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,027 [WARNING] [CiscoID:3eafbbfc-824f-43dd-9923-53881b59182e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,081 [WARNING] [CiscoID:9019f6e4-4ccc-4a2a-891e-6655f79ba623] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,082 [WARNING] [CiscoID:e5ddeeb1-bcc0-49d7-b529-255abf4117d9] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,083 [WARNING] [CiscoID:e949de9b-04fa-44cc-81dc-7d048c1ffb83] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,089 [WARNING] [CiscoID:102aee6f-2867-4a39-a3ac-6878ae08f2c5] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,096 [WARNING] [CiscoID:38d8ecc6-7bbb-40bb-ac1b-90c4353e00f7] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,097 [WARNING] [CiscoID:9410a7c5-0fda-4656-9f36-528990dc42a9] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,098 [WARNING] [CiscoID:6fd2d44c-e7ae-40b9-a628-d20385be7026] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,099 [WARNING] [CiscoID:11c628cb-3f18-4019-850d-27b2cf7d1071] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,139 [WARNING] [CiscoID:eb531375-c9c7-4a98-8f6e-429acebb91d1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,140 [WARNING] [CiscoID:b9a7f039-1e04-4412-84ca-445208ba34d0] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,140 [WARNING] [CiscoID:48131758-50e8-4835-bd85-1b0e0dc740f2] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,141 [WARNING] [CiscoID:ea7cf441-6aa1-4644-9bd8-f2c47fc76630] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,142 [WARNING] [CiscoID:415c1128-bf52-48b7-8019-04e736f82751] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,142 [WARNING] [CiscoID:2fec9454-2133-4588-b93e-6a0bd7b0d1d4] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,152 [WARNING] [CiscoID:5f3c070e-9c83-48fd-b00f-2d02896fca35] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,170 [WARNING] [CiscoID:61097522-d947-4213-9131-415e889d38bb] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,172 [WARNING] [CiscoID:d9b8c86b-de05-40c3-9302-dc27e0b55c22] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,194 [WARNING] [CiscoID:d9cf8221-c277-4ea7-9fde-cd3ac30f6d7f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,195 [WARNING] [CiscoID:e834025d-4ee4-444c-8253-ea645e853581] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,232 [WARNING] [CiscoID:c415aedf-4936-4d94-9d75-34b2d82399ae] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,234 [WARNING] [CiscoID:f0d04002-2b89-4764-90cf-e8c43ee1463a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,234 [WARNING] [CiscoID:ff8f909c-239c-4769-9cac-e7187caa6cc4] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,235 [WARNING] [CiscoID:33f8bac5-fd34-4f11-a673-5f2e91d4f8cf] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,247 [WARNING] [CiscoID:ce8160ae-187d-4dae-8ff7-eb1461f3d49b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,248 [WARNING] [CiscoID:0ba39e0c-47ee-4e5e-894c-c375b09dd2fa] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,250 [WARNING] [CiscoID:d7c8d984-1117-44f1-810f-7ce29f108002] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,293 [WARNING] [CiscoID:89f06511-5346-4e8d-a86d-49319e19180f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,303 [WARNING] [CiscoID:8a5e8366-07da-459f-8db6-c1b2cc5a334e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,303 [WARNING] [CiscoID:b59cac09-8a1e-467b-b1f5-7e0ad85be836] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,306 [WARNING] [CiscoID:0a8283c8-1c4c-46d8-9244-480cda557eb5] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,307 [WARNING] [CiscoID:15d338a2-1fc1-469d-b77a-33909feecc2e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,308 [WARNING] [CiscoID:1d8f40f8-d253-458e-ba97-831bc4f40449] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:23:16,352 [WARNING] [CiscoID:1390000f-8a38-46d0-a134-e5c8984fc9a4] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,750 [WARNING] [CiscoID:3f079fde-68b0-4566-8847-35577267b673] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,752 [WARNING] [CiscoID:1ce6d9d6-73a7-4dd8-8178-0e7957dd5409] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,753 [WARNING] [CiscoID:d680d056-3011-405d-9fde-67f8c6668463] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,766 [WARNING] [CiscoID:b3eb0876-1fb3-4bc2-9a8c-6bf3629ef868] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,768 [WARNING] [CiscoID:5b7559a6-598d-4433-8da6-493a9e98cb7e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,781 [WARNING] [CiscoID:e4f0c5b6-7079-4d0f-a398-32850a6e246a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,782 [WARNING] [CiscoID:30cae247-62a2-4855-96ae-46daa191c14c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,783 [WARNING] [CiscoID:0abd90b6-4345-49b3-a0b9-9371e7fdc626] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,784 [WARNING] [CiscoID:94cbf21e-a3cb-4fed-9950-295e0a456900] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,785 [WARNING] [CiscoID:e0db1d91-ed8f-47bc-b029-16284454975a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,786 [WARNING] [CiscoID:f2a9718c-f17c-4d7e-8f3a-730df1687edb] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,787 [WARNING] [CiscoID:d662ccde-a7f2-420a-8b1c-2a6a63f5f9c1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,800 [WARNING] [CiscoID:dce5b6ad-8dc4-4dda-a179-ffea7447a104] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,800 [WARNING] [CiscoID:7b6a1ee8-62a5-404a-9f73-620b5c6c507e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,801 [WARNING] [CiscoID:f12f54b7-13a8-4e07-a644-a9a5bfa930b6] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,801 [WARNING] [CiscoID:f96906b9-dad2-4acb-b798-1b11462a1b46] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,802 [WARNING] [CiscoID:49e8c3a8-0cb5-4bde-a0aa-6527cd8bd011] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,802 [WARNING] [CiscoID:2c279a89-55b3-4e4c-96b0-c9873f4630f3] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,836 [WARNING] [CiscoID:6a8c21bf-7ad2-43fc-b11c-6450f6b35fc9] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,836 [WARNING] [CiscoID:635f3007-4643-48f2-980d-f9364ca79066] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,837 [WARNING] [CiscoID:d721bcd5-2090-4556-a400-6d98519f8ab5] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,866 [WARNING] [CiscoID:8abba94c-6bc1-4e82-b877-bbc692c8bf51] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,867 [WARNING] [CiscoID:f883dd2d-ed05-446c-bbbf-d20b0e701872] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,867 [WARNING] [CiscoID:bb1c970b-9fa3-42d9-a9d5-9b649385e49c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,868 [WARNING] [CiscoID:f126fb83-42e8-4014-a7f6-d798abf28e9b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,868 [WARNING] [CiscoID:d5eb9cb7-5c04-45fc-8946-1be431abc3d5] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,868 [WARNING] [CiscoID:4af88880-58c9-468c-b206-da37a7df1fea] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,869 [WARNING] [CiscoID:9f268b6b-684b-4de0-86ae-fd73cf8eefe8] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,871 [WARNING] [CiscoID:b8d7071b-8946-4d73-ba09-6c3e3d450c65] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,872 [WARNING] [CiscoID:df3874f6-cec2-4362-afd4-f24b363616f8] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,908 [WARNING] [CiscoID:00751308-a6cf-47cf-aeac-2978907651ee] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,908 [WARNING] [CiscoID:9f864a67-b4fa-49d2-97f2-c46a906acdcf] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,908 [WARNING] [CiscoID:c72e1f2c-533c-439a-8876-940c640a13ab] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,909 [WARNING] [CiscoID:791e517e-1601-465c-9e57-117813c19b38] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,909 [WARNING] [CiscoID:69494957-4d29-44ab-ae97-1bd058d07ba0] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,910 [WARNING] [CiscoID:432992cd-026e-4c2e-8ad6-715a258fed58] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,911 [WARNING] [CiscoID:b4a3e569-4049-484c-8a1d-4687752129cb] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,911 [WARNING] [CiscoID:46b52a6f-b809-4fe1-88f4-20fffe02a847] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,912 [WARNING] [CiscoID:42f5a374-7f61-4e72-9034-a2131cedb877] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,913 [WARNING] [CiscoID:54b33708-ec1c-4609-9dd6-adea601a8850] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,913 [WARNING] [CiscoID:cd45c70d-3ffb-4c42-a8a3-8f725a384a3f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,928 [WARNING] [CiscoID:375c296d-b162-4893-9786-d6b907dd44d4] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,929 [WARNING] [CiscoID:62718f08-8fc3-48f9-b5e3-ccd0794af226] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,929 [WARNING] [CiscoID:8f1db5ed-0ae5-4814-8fec-3c498b834d53] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,969 [WARNING] [CiscoID:9b62ec24-ab95-4f7c-9dc0-8254825588de] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,969 [WARNING] [CiscoID:2b56e17b-a5ff-4952-8710-94c70b8495e9] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,970 [WARNING] [CiscoID:590749c8-4152-4c6c-9288-27398faaced6] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,971 [WARNING] [CiscoID:3aced4d3-862b-4b63-8589-fe9ac5ef9ece] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,972 [WARNING] [CiscoID:8e6232b6-812d-442b-8263-2b0bdb8bf2f8] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,972 [WARNING] [CiscoID:d9b53fc1-3598-4cc2-a707-b52c359d253c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,972 [WARNING] [CiscoID:f8833a67-2161-41c9-ad12-5f6d75e72536] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,973 [WARNING] [CiscoID:3f6a3493-5e86-431b-8f2e-eadce429e858] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,974 [WARNING] [CiscoID:2294b23f-9fe7-4d8c-a129-ee2ebaec452f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,974 [WARNING] [CiscoID:0c202f92-f476-4462-8d26-e03d62ef8b10] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,974 [WARNING] [CiscoID:4bbe4c60-9e38-4c6a-9e90-ad2f47d2306f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,975 [WARNING] [CiscoID:a375ae04-48cf-4de3-acf0-38d695294d34] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,976 [WARNING] [CiscoID:b9d0b794-a6c1-43a3-82fb-278e33dd7ca9] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,976 [WARNING] [CiscoID:3115d65f-e56d-4b34-9ca2-7b32d82d0f19] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:15,977 [WARNING] [CiscoID:76c4486a-0e0f-4567-8da5-1425eefcca29] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:16,025 [WARNING] [CiscoID:564c188e-2ffd-4f5a-a368-e5b554359459] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 13:33:16,026 [WARNING] [CiscoID:d92e7b0a-9be3-4c55-bdea-0efd43ec3c74] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:46:38,897 [WARNING] ⚠️ Existing combined workbook is unreadable ([Errno 13] Permission denied: 'reports/combined_grpc_suite_report.xlsx'). Recreating workbook.
+2026-06-24 14:46:39,036 [WARNING] ⚠️ Combined workbook locked (attempt 1/6). Retrying in 1s...
+2026-06-24 14:46:40,038 [WARNING] ⚠️ Combined workbook locked (attempt 2/6). Retrying in 1s...
+2026-06-24 14:46:41,044 [WARNING] ⚠️ Combined workbook locked (attempt 3/6). Retrying in 1s...
+2026-06-24 14:46:42,053 [WARNING] ⚠️ Combined workbook locked (attempt 4/6). Retrying in 1s...
+2026-06-24 14:46:43,054 [WARNING] ⚠️ Combined workbook locked (attempt 5/6). Retrying in 1s...
+2026-06-24 14:46:44,058 [ERROR] ❌ Failed to update combined workbook: [Errno 13] Permission denied: 'reports/combined_grpc_suite_report.xlsx'
+2026-06-24 14:48:15,525 [WARNING] [CiscoID:7805dfa5-81de-42fd-944d-704762653b1f] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,578 [WARNING] [CiscoID:44e885ae-afa3-40e0-841d-afd8692e3134] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,579 [WARNING] [CiscoID:b9018cfa-2ff7-4d15-952f-955c332438f8] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,580 [WARNING] [CiscoID:8af1cf82-95e4-4bb5-996e-9dd9b87e73a1] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,582 [WARNING] [CiscoID:0b8c1840-b7c6-455d-ac98-858f667d62b9] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,599 [WARNING] [CiscoID:29c77edc-1513-4cfc-82f2-1fd31d5954e6] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,600 [WARNING] [CiscoID:27994abb-b12b-4f2e-8315-8207b994aaa3] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,601 [WARNING] [CiscoID:dd42c9e1-e8aa-45d4-b005-adf58829a353] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,603 [WARNING] [CiscoID:da70cb88-92b2-4b57-b4bd-2c90f11b41bc] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,607 [WARNING] [CiscoID:38461efa-9751-4d11-8f06-7124879b1f77] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,608 [WARNING] [CiscoID:69f9056d-6eb6-4023-b299-9c7890e206bd] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,608 [WARNING] [CiscoID:e90779a9-b420-4055-8724-3480f2ec8f85] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,609 [WARNING] [CiscoID:573f1d9b-22a6-4306-acf7-149bbfbc746b] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,609 [WARNING] [CiscoID:7fbf4925-40b7-4e51-847d-7a4f5fba3cd3] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,611 [WARNING] [CiscoID:05d56c5f-33ac-4846-8365-0e4a2f5e331f] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,634 [WARNING] [CiscoID:63ec9ba7-d128-43be-9c8d-0a6f3331d9ab] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,635 [WARNING] [CiscoID:b144aace-e34a-496d-a1bd-251b2e7b0366] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,656 [WARNING] [CiscoID:318c79e6-472e-4721-9594-1c80af510787] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,664 [WARNING] [CiscoID:8e46378b-8f93-4906-90a9-b068536ac620] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,665 [WARNING] [CiscoID:1a159376-0d58-4467-9e97-07a1a99d9abf] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,666 [WARNING] [CiscoID:4ead9b66-e7d4-4d7d-99f4-37d639e2faa2] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,699 [WARNING] [CiscoID:6bd179d8-878e-497b-a564-d2ea23d9275f] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,713 [WARNING] [CiscoID:0867e39c-9b37-45d8-ae58-8df082b7fcd9] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,723 [WARNING] [CiscoID:5313c105-5462-4559-8731-8dfa88a69128] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,724 [WARNING] [CiscoID:b951b502-407b-4428-8a90-d0f49c61489f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,726 [WARNING] [CiscoID:e59635be-756d-4336-bb32-e4ca3f8cdfeb] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,728 [WARNING] [CiscoID:68876130-265e-49dd-806e-29bfe23e5af2] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,729 [WARNING] [CiscoID:09a52026-0f5a-43b1-a348-89787d3cea75] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,729 [WARNING] [CiscoID:d3e075af-bdf5-41f5-b7e3-954fb3e9403f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,730 [WARNING] [CiscoID:d924d829-8582-44fc-bdf2-b136d0022855] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,731 [WARNING] [CiscoID:b7f0e19b-e47d-4474-a2ce-bcab874f6190] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,732 [WARNING] [CiscoID:962b67cb-0e97-449b-bbc0-52d88150330b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,732 [WARNING] [CiscoID:6990abb1-2ba4-4b53-b707-a5da7a379c4a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,733 [WARNING] [CiscoID:ac30a14a-2590-4faf-826a-9e5ac4ae5dcf] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,752 [WARNING] [CiscoID:dad52ab2-fe89-43a0-b776-2309d249e346] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,754 [WARNING] [CiscoID:31d3ce8d-d6bd-4497-a285-23ca27aa66fb] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,774 [WARNING] [CiscoID:339abe98-8c42-4082-88f6-c42e9c5f9b3e] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,774 [WARNING] [CiscoID:57bf2575-88cc-4bed-b940-84f65384392b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,775 [WARNING] [CiscoID:46d85c52-e4d9-4ede-838c-955b36b38217] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,775 [WARNING] [CiscoID:d87ef93a-a249-48bb-9685-1001f4fd13b6] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,799 [WARNING] [CiscoID:418a309e-9aa1-4916-84f5-02fbca2965cf] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,804 [WARNING] [CiscoID:cfb715b1-6189-4f32-bbf6-cbf101f946a8] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,806 [WARNING] [CiscoID:e3c66ff6-b371-4095-a8a2-433f964db025] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,807 [WARNING] [CiscoID:2aa33b3e-c49a-4950-9701-1923c4ce1271] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,808 [WARNING] [CiscoID:e0bdf0a8-0974-46fb-b771-1114945da29b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,816 [WARNING] [CiscoID:214a7697-1835-4108-b059-ad5c3ab6fc27] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,817 [WARNING] [CiscoID:db02e11a-a4ec-4299-8af4-c1fe6797caf7] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,818 [WARNING] [CiscoID:b8f04b15-4d65-46b2-b16e-4c1419c27faa] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,820 [WARNING] [CiscoID:d0e17823-321d-47ed-965b-3a45e50b23fa] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,820 [WARNING] [CiscoID:cec2b3b2-970f-46d0-a0d8-a37ac1a80e14] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,831 [WARNING] [CiscoID:4659af8e-c7b2-46e6-a9e5-787999d1559b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,843 [WARNING] [CiscoID:5a6580d4-c772-4c01-9d84-388ce08c55b8] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,859 [WARNING] [CiscoID:5ae8489b-1a68-4a93-abbd-ae8348ed1875] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,862 [WARNING] [CiscoID:87e44687-7ee6-4f4e-a5b8-85c6dd463ed5] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 14:48:15,867 [WARNING] [CiscoID:d67c2bbb-e7cf-4f60-a657-de99b51da730] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,872 [WARNING] [CiscoID:eeafc7e0-f9a2-4d59-85a6-244d37eee1a9] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,877 [WARNING] [CiscoID:0704f6d9-de6b-4e6c-882c-463483a82caa] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,878 [WARNING] [CiscoID:4d96d6e4-6fa9-4f83-a644-7779f6055686] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,952 [WARNING] [CiscoID:59a96170-c94f-4cf4-8bad-817887dc074d] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,953 [WARNING] [CiscoID:68fe2d37-3d97-4337-a62b-d60abade7129] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,956 [WARNING] [CiscoID:902cef77-4635-4444-86ab-f2d9e07dbe1e] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,956 [WARNING] [CiscoID:2d277d01-afa9-422f-ad2f-5769f8a4f39c] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,972 [WARNING] [CiscoID:c9d8872f-aec7-4e0f-b217-88e45917a460] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,973 [WARNING] [CiscoID:a28e5802-3b8d-42c5-89c1-1a17f4b01857] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,975 [WARNING] [CiscoID:2641f6dc-98a0-4201-80f1-2a5185864917] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,976 [WARNING] [CiscoID:5c2fadb3-d68d-4249-8861-4a18d4ad7917] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,977 [WARNING] [CiscoID:f2b8fb57-a965-4ff4-a52a-a7c19d5bcec8] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:15,978 [WARNING] [CiscoID:3bdb748c-8c12-4eb9-8fa8-f8fc20217e58] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,023 [WARNING] [CiscoID:643f1789-b126-45a7-bf41-40b1a17ecd65] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,028 [WARNING] [CiscoID:078f8586-16fb-4f84-99e1-9a5a0399604c] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,033 [WARNING] [CiscoID:e5e1865d-81a6-4ae0-9bb8-972e794735bd] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,038 [WARNING] [CiscoID:6dc83b72-599d-49e0-ba80-6d6a8be50299] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,111 [WARNING] [CiscoID:c9f66f73-3951-4e21-80e5-199c79cdbc93] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,116 [WARNING] [CiscoID:1ca7b2a1-d62e-418b-8577-f1b0e93f4a8c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,117 [WARNING] [CiscoID:24746d16-cc4c-47d9-8e3a-f48a7048d67f] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,119 [WARNING] [CiscoID:33bbdb78-3030-4d6c-bb80-6af0a69d4c3a] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,122 [WARNING] [CiscoID:21f22dfa-9c85-41b8-b88e-ae9a985c5e60] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,128 [WARNING] [CiscoID:3ad23837-b2f1-4739-8b2a-6b3cb333e91c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,130 [WARNING] [CiscoID:7eeba207-293f-4f27-9dc4-4214efeefaff] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,132 [WARNING] [CiscoID:98b7d2c9-5bf4-401c-9973-f6474b3471e7] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,178 [WARNING] [CiscoID:d217d71c-868b-41b0-9505-78d23cf30694] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,179 [WARNING] [CiscoID:2488340a-2819-4d16-a51a-32fcc32fe941] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,179 [WARNING] [CiscoID:a5990dc6-7e43-4cae-bc5a-d93cc245c77a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,182 [WARNING] [CiscoID:50f51942-5317-4f83-850c-933340b1f5b2] Transient stream error (INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,182 [WARNING] [CiscoID:07e62292-3fe5-4d4f-9686-5e228dce46f3] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,191 [WARNING] [CiscoID:cf662d75-5627-46a8-96ae-e93ca7d75807] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,233 [WARNING] [CiscoID:a2a56cf5-7c3b-451d-8d6b-ea80203a32c1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,243 [WARNING] [CiscoID:ab780e5a-2a03-4a72-b8ab-e63cdc4fc8df] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,244 [WARNING] [CiscoID:f26e2a93-8cca-43af-b59a-2deb57227e53] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,245 [WARNING] [CiscoID:5e2798d1-d56d-4edf-9d62-b7c92a22b286] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,246 [WARNING] [CiscoID:df21c0bc-37cd-46e7-bd25-b669664e0c7b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,248 [WARNING] [CiscoID:ada811ac-0217-4bae-9f28-077b8d9debaf] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,249 [WARNING] [CiscoID:bbe874ed-a1b2-4ea0-a703-d04270d0385b] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,265 [WARNING] [CiscoID:1f8ae7d0-381b-48ea-85c7-97fadc9c2ea6] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,266 [WARNING] [CiscoID:22c975d6-8feb-47fa-a9bf-4a033bf53272] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,267 [WARNING] [CiscoID:38d4a0f9-0035-4874-bd9a-d6a1d25c2229] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,304 [WARNING] [CiscoID:aa44233b-9214-4158-b643-38a4e5ffd60c] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,304 [WARNING] [CiscoID:b867e3d3-31a7-4be7-999e-f287871ee070] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,305 [WARNING] [CiscoID:5853969f-a518-4c23-be5d-77671a1dce31] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,305 [WARNING] [CiscoID:8f74abd5-91ae-4049-b333-81e0198f6d00] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,306 [WARNING] [CiscoID:e420aab1-9327-460f-918d-8d7ed77a8e40] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,306 [WARNING] [CiscoID:472d6f1a-3569-47f1-b2e4-1dd214b78925] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,306 [WARNING] [CiscoID:97091de5-8b91-4451-bc97-2d04a86c13b1] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,307 [WARNING] [CiscoID:e02344cc-f1ca-4750-8064-51499f2a1601] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,307 [WARNING] [CiscoID:671635c5-a25d-4dd7-8dff-ad425b5d94f6] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,308 [WARNING] [CiscoID:15aef05c-9fb6-4ee9-bbab-0fe5de76f09a] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,308 [WARNING] [CiscoID:6ee9da25-780a-42b5-980e-4a304ef12762] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,361 [WARNING] [CiscoID:09d8f2b8-7a7e-42f5-bd6f-ae56f9532f85] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:03:16,363 [WARNING] [CiscoID:44e49eb4-5269-41c4-9dc9-0b3a18330678] Transient stream error (UNAVAILABLE: Received http2 header with status: 502). Retry 1/1 with channel reset.
+2026-06-24 15:18:15,930 [ERROR] [CiscoID:869abe5b-1793-46ea-b951-d1f636b7599e] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 15:18:15,958 [ERROR] [CiscoID:6d9cfcca-48c9-4657-bc35-88fd6e61ef63] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:04:54,218 [ERROR] [CiscoID:de1ee263-7b02-45ea-b599-3e2b84a9497f] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:04:54,280 [ERROR] [CiscoID:7de07cf5-96a8-4a42-aff5-7736607defc3] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:04:54,281 [ERROR] [CiscoID:c1866e95-899e-4f54-915c-aaa2629260dd] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:04:54,282 [ERROR] [CiscoID:460df93f-922a-4869-84e9-5a8aa0e0fa48] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:04:54,330 [ERROR] [CiscoID:ad93fb30-f371-48be-b5d2-d388a0aa6316] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:04:54,342 [ERROR] [CiscoID:b6041c6b-14f6-4f63-bbd8-9d3a0ac7a6e8] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:28,977 [ERROR] [CiscoID:f3d68151-257f-4f1b-94e9-19725b8f760b] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:28,978 [ERROR] [CiscoID:8bd883d6-2b55-423e-a563-7b9c96024b4f] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:28,979 [ERROR] [CiscoID:f5826897-1786-4a26-b5fe-c13fcdc9065c] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:28,980 [ERROR] [CiscoID:c119d964-076c-49b6-98fb-b68b16e61922] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:28,983 [ERROR] [CiscoID:e01e8058-4504-4e0f-88fe-2c4e12cad837] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:30,900 [ERROR] [CiscoID:a647f088-6a37-4943-ac43-2b0d687dd916] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:31,723 [ERROR] [CiscoID:d2e18616-d61f-49af-8b1d-ffe7d9c25948] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:31,724 [ERROR] [CiscoID:d97b0d04-7d5d-46d9-afcf-59d4f8847f70] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:31,724 [ERROR] [CiscoID:f2133481-8d5c-4c72-a497-c79791d6413c] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:43,011 [ERROR] [CiscoID:071b4877-7e4b-45a8-9ce8-c0788d68eb6e] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:45,399 [ERROR] [CiscoID:205c4bee-388d-474e-80ed-3cb3db06b002] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:05:45,400 [ERROR] [CiscoID:14b23ee8-86b2-4607-b580-1e59902a7fc1] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:05:47,100 [ERROR] [CiscoID:e7a97ba2-ea7d-448b-be6b-8b010204a0c2] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:47,101 [ERROR] [CiscoID:2480e973-9337-4fe3-8649-f76d9426a953] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:47,110 [ERROR] [CiscoID:3dba7a97-d03e-45bc-b964-23f6399e49df] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:47,110 [ERROR] [CiscoID:f1846ab4-92db-4162-ae63-14ca675feffc] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:05:51,429 [ERROR] [CiscoID:e5be9265-0cc8-4a5a-a58e-e41baea86093] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:05:51,484 [ERROR] [CiscoID:d8ccd5e4-132b-4b69-9d97-9b7a73db0d66] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:05:51,520 [ERROR] [CiscoID:44a69ead-f5ca-4397-be17-c8105621d6ff] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:05:51,867 [ERROR] [CiscoID:7dcc17f2-863b-407d-b56d-fd9d810d0911] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:05:52,709 [ERROR] [CiscoID:bb3b3cf9-c35a-492f-975a-99ba4e5f3e4d] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:05:53,128 [ERROR] [CiscoID:974d6011-250e-4b92-a142-79887472ceaf] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:30,726 [ERROR] [CiscoID:db4415b8-b655-45fd-b7f4-192e8872a5f3] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:30,771 [ERROR] [CiscoID:b58cbb21-39f4-40e5-9450-4a1dcd4de461] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:32,362 [ERROR] [CiscoID:c691fe7d-cd4d-4e71-b2e8-b8f65acd4829] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:32,362 [ERROR] [CiscoID:6c016fae-766c-4080-8231-00561358a844] Call Failed | Error Trace: INTERNAL: Stream removed (Received RST_STREAM with error code 2 (RST_STREAM))
+2026-06-24 16:06:38,241 [ERROR] [CiscoID:b76c8fcf-a45a-43ab-b66c-cb26a03bc464] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,084 [ERROR] [CiscoID:9c2de31b-b966-4971-b28d-c40a0ccf2082] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,085 [ERROR] [CiscoID:56d6f20a-1da9-4bae-bbc9-4302e0c16263] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,085 [ERROR] [CiscoID:fbe5cdda-b01c-4c4c-b415-cb9659a3ab24] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,086 [ERROR] [CiscoID:742be277-fcee-40a9-90d4-95d150dda3f3] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,087 [ERROR] [CiscoID:e4b15d11-1f4f-4014-840a-24d20eea5d43] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,087 [ERROR] [CiscoID:6edcccab-3d3f-4ea8-a26b-004a2a054557] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,087 [ERROR] [CiscoID:c6731bc5-c1bd-4410-b77d-ebf7c2a4eb1e] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,088 [ERROR] [CiscoID:27655e08-5af2-40b0-be39-bb86ae68e796] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,088 [ERROR] [CiscoID:3e201d56-7103-4021-92be-6542fb2915a8] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,089 [ERROR] [CiscoID:b3f6e07f-aa42-4d7f-b552-caae87c8f838] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,089 [ERROR] [CiscoID:ea003d6c-3777-4e27-a5d3-a824f63b4cfb] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,091 [ERROR] [CiscoID:114d15c4-b011-4fa0-9359-3eda43b3f7a8] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,091 [ERROR] [CiscoID:dd5dd0ea-e349-4c27-bb00-86cb1afdd6b2] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,092 [ERROR] [CiscoID:d86c4eef-a52d-4ec5-9288-2fe7cb535a7f] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,092 [ERROR] [CiscoID:62b9cf3c-8e85-42fd-827c-51dfcb8fc49f] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,093 [ERROR] [CiscoID:25e164bd-e1c7-4825-b93b-2291b18eecf2] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,148 [ERROR] [CiscoID:8c81fb39-eee0-409a-96dd-0dc76c56c581] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,149 [ERROR] [CiscoID:bae13cb4-a378-41f0-8444-c647f8b3541e] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,149 [ERROR] [CiscoID:32d6b944-8c07-4274-bd4d-f96533624da2] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,151 [ERROR] [CiscoID:29f8df9b-8dd7-4f6f-bbce-ce46b70b4488] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,152 [ERROR] [CiscoID:a785b65f-87e3-4312-8755-73d6c15b3709] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
+2026-06-24 16:06:39,154 [ERROR] [CiscoID:f895c3d5-e04c-44d1-a21c-7505ef8a4679] Call Failed | Error Trace: UNAVAILABLE: Received http2 header with status: 502
